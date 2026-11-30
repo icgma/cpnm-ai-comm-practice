@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-11-29T05:18:48Z</updated>
+  <updated>2026-11-30T05:54:25Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-29</title>
+    <title>AI+传媒 前沿动态 · 2026-11-30</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-11-29</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-11-30</id>
+    <updated>2026-11-30T12:00:00Z</updated>
+    <published>2026-11-30T12:00:00Z</published>
+    <summary type="text">生成式AI工具在传媒领域的商业化应用加速 · 42州AGs阻止Character.AI出售用户聊天 · EA在FIFA 27引入AI生成传奇解说员 · 奕境汽车与宇树科技战略合作 · Clay整合GPT-6与Codex优化销售策略 · AI加速《侠盗猎车手6》内容创作 · 宇树机器人终端导购系统 · 印度AI数据本地化战略</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-11-29</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-29.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-29.html</id>
     <updated>2026-11-29T12:00:00Z</updated>
     <published>2026-11-29T12:00:00Z</published>
     <summary type="text">42州禁售Character.AI聊天数据 · 印度AI数据本地化计划</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-01T12:00:00Z</updated>
     <published>2026-11-01T12:00:00Z</published>
     <summary type="text">LRMoE模型优化训练效率 · AI训练偏好标准化协议 · 数据中心债务与AI算力成本 · 中美AI竞赛经济影响分析 · U盘硬件加密漏洞事件 · AI监管隐喻研究</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-10-31</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-10-31.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-10-31.html</id>
-    <updated>2026-10-31T12:00:00Z</updated>
-    <published>2026-10-31T12:00:00Z</published>
-    <summary type="text">WebAnything: 可扩展代理训练环境 · LLM代理知识图谱验证 · OpenAI与ServiceNow企业级合作 · 国会批评司法部支持OpenAI · 维基百科呼吁AI版权中间立场 · 企业服务流程集成案例 · 谷歌AI竞争危机分析 · 生成式AI版权法影响评估</summary>
   </entry>
 </feed>
