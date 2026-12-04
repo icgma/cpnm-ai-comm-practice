@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-12-03T23:27:56Z</updated>
+  <updated>2026-12-04T12:43:18Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-12-03</title>
+    <title>AI+传媒 前沿动态 · 2026-12-04</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-03</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-04</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <published>2026-12-04T12:00:00Z</published>
+    <summary type="text">Anthropic 技术对传媒内容生成与伦理的影响 · 谷歌搜索接入Gemini 4 Neon AI Mode · TURF：工具交互式LLM失败风险量化 · 开源项目Crosspoint Reader的LLM启示 · AI meme视频生成工具 · Pillowfort游戏开发工具 · CLI命令行工具 · 印度AI数据本地化计划</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-12-03</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-12-03.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-12-03.html</id>
     <updated>2026-12-03T12:00:00Z</updated>
     <published>2026-12-03T12:00:00Z</published>
     <summary type="text">Language as a First-Class Citizen in Multimodal Representation Learning · NY State Issues 5 Year Ban on AI Chatbot Toys · 谷歌推出AI游戏创作工具Pillowfort · AI Agents Enable Mass Profiling · 游戏科研跨界项目 · Instagram/Facebook AI诈骗防护 · NY State Issues 5 Year Ban on AI Chatbot Toys · 印度浮出AI计划</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-05T12:00:00Z</updated>
     <published>2026-11-05T12:00:00Z</published>
     <summary type="text">不要让 AI 代表你 · Images 2.6 · MCPGuard · AI改造欧洲房地产管理 · AI生成电视节目 · 纽约时报起诉Brave浏览器AI抓取绕过付费墙</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-04</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-04.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-04.html</id>
-    <updated>2026-11-04T12:00:00Z</updated>
-    <published>2026-11-04T12:00:00Z</published>
-    <summary type="text">美团发布 LongCat-2.5 AI模型 · 3D 版《看不见的城市》 · Anthropic AI支出分析工具 · MemU-Bench交互优化 · AI改造欧洲房产管理 · 选举信息战AI指挥中心 · 本地化AI数据架构 · AI虚拟形象讽刺无效会议</summary>
   </entry>
 </feed>
