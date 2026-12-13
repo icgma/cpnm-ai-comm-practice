@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-12-12T13:30:44Z</updated>
+  <updated>2026-12-13T11:26:42Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-12-12</title>
+    <title>AI+传媒 前沿动态 · 2026-12-13</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-12</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-13</id>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <published>2026-12-13T12:00:00Z</published>
+    <summary type="text">OpenAI推出GPT-6.3 Astra · 澳大利亚AI企业推动版权法改革 · Niantic Spatial的Vega AI生成3D地图 · 影视作品塑造技术巨头为反派 · 无限制新闻单图AI代理 · GPT-6 Cyber发现Firefox漏洞 · ChatGPT暴力内容实时拦截 · AI导致开源代码质量下降</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-12-12</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-12-12.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-12-12.html</id>
     <updated>2026-12-12T12:00:00Z</updated>
     <published>2026-12-12T12:00:00Z</published>
     <summary type="text">开源AI写作检测工具 · Qwen-SVG多模态生成 · 华为昇腾大模型加速 · 生成式AI规模化应用 · AI分叉提示平台 · AI安全漏洞检测 · 开源电子书阅读器 · AI版权立法争议</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-13T12:00:00Z</updated>
     <published>2026-11-13T12:00:00Z</published>
     <summary type="text">通过音乐视频分析AI监管挑战 · 英伟达CEO反对AI监管 · AI时代的“粘合工作”价值 · 意识保存与AI风险权衡 · AI供应商数据泄露事件 · AI房产图像增强争议 · Claude进入微软Office领域 · 通过音乐视频分析AI监管挑战</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-12</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-12.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-12.html</id>
-    <updated>2026-11-12T12:00:00Z</updated>
-    <published>2026-11-12T12:00:00Z</published>
-    <summary type="text">苹果发布Secure Exclaves安全架构强化AI设备隐私 · AI对自由职业的影响 · Adobe推出AI照片导航与角色采访工具 · OpenAI技术提升旅行与工作体验 · Claude推动Anthropic IPO进程 · Scott Wiener或主导联邦AI政策制定</summary>
   </entry>
 </feed>
