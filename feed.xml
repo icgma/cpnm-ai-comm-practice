@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-12-13T11:26:42Z</updated>
+  <updated>2026-12-14T12:11:47Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-12-13</title>
+    <title>AI+传媒 前沿动态 · 2026-12-14</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-13</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-14</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <summary type="text">德国电信推出通话AI翻译功能 · 腾讯混元发布Hy ASR 3.0 · 海光信息发布深算四号DCU · Google新增SynthID Detector · 利用GPT-6 Cyber发现Firefox漏洞 · 强化ChatGPT暴力干预措施 · OmniMemory多模态长期记忆架构 · 印度推行AI本地化战略</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-12-13</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-12-13.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-12-13.html</id>
     <updated>2026-12-13T12:00:00Z</updated>
     <published>2026-12-13T12:00:00Z</published>
     <summary type="text">OpenAI推出GPT-6.3 Astra · 澳大利亚AI企业推动版权法改革 · Niantic Spatial的Vega AI生成3D地图 · 影视作品塑造技术巨头为反派 · 无限制新闻单图AI代理 · GPT-6 Cyber发现Firefox漏洞 · ChatGPT暴力内容实时拦截 · AI导致开源代码质量下降</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-14T12:00:00Z</updated>
     <published>2026-11-14T12:00:00Z</published>
     <summary type="text">亚马逊计划拥有全球产品数据以对抗AI购物代理 · MathHelm：AI生成论文验证平台 · Browserr：AI代理专属浏览器 · AI在传媒场景的应用边界与伦理挑战 · AI赋能创意团队效率提升 · AI驱动旅游预订系统升级 · AI虚拟形象会议协作工具 · 加州AI立法与数据中心监管动态</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-13</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-13.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-13.html</id>
-    <updated>2026-11-13T12:00:00Z</updated>
-    <published>2026-11-13T12:00:00Z</published>
-    <summary type="text">通过音乐视频分析AI监管挑战 · 英伟达CEO反对AI监管 · AI时代的“粘合工作”价值 · 意识保存与AI风险权衡 · AI供应商数据泄露事件 · AI房产图像增强争议 · Claude进入微软Office领域 · 通过音乐视频分析AI监管挑战</summary>
   </entry>
 </feed>
