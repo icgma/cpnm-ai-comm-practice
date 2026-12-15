@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-12-14T12:11:47Z</updated>
+  <updated>2026-12-15T18:04:35Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-12-14</title>
+    <title>AI+传媒 前沿动态 · 2026-12-15</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-14</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-15</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <published>2026-12-15T12:00:00Z</published>
+    <summary type="text">Sphota-240M亚亿级语义优先语言模型技术报告 · OpenAI：2027 年将成为智能体企业元年 · 联合国发布AI对儿童认知危害报告 · 前英国首相谈数据中心支持AI · 与NORAD合作2026版圣诞老人追踪 · 设计师自动化动画全流程 · AI安全预警与行业应对 · 《我爱我家》AI续集侵权下架</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-12-14</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-12-14.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-12-14.html</id>
     <updated>2026-12-14T12:00:00Z</updated>
     <published>2026-12-14T12:00:00Z</published>
     <summary type="text">德国电信推出通话AI翻译功能 · 腾讯混元发布Hy ASR 3.0 · 海光信息发布深算四号DCU · Google新增SynthID Detector · 利用GPT-6 Cyber发现Firefox漏洞 · 强化ChatGPT暴力干预措施 · OmniMemory多模态长期记忆架构 · 印度推行AI本地化战略</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-15T12:00:00Z</updated>
     <published>2026-11-15T12:00:00Z</published>
     <summary type="text">探讨 AI 生成内容的伦理边界 · 华为余承东自曝 Mate X 系列AI功能突破 · 小米18 Pro 系列海外适配生成式 AI 背屏应用 · Nvidia 领导层变动冲击传媒级 AI 算力供给 · Anthropic CEO 推动传媒 AI 伦理框架重构 · AI 优化系外行星搜索算法 · AI 虚拟形象参会实验 · 首个 AI 音乐奖项探讨版权归属</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-14</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-14.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-14.html</id>
-    <updated>2026-11-14T12:00:00Z</updated>
-    <published>2026-11-14T12:00:00Z</published>
-    <summary type="text">亚马逊计划拥有全球产品数据以对抗AI购物代理 · MathHelm：AI生成论文验证平台 · Browserr：AI代理专属浏览器 · AI在传媒场景的应用边界与伦理挑战 · AI赋能创意团队效率提升 · AI驱动旅游预订系统升级 · AI虚拟形象会议协作工具 · 加州AI立法与数据中心监管动态</summary>
   </entry>
 </feed>
