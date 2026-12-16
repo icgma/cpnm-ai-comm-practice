@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-12-15T18:04:35Z</updated>
+  <updated>2026-12-16T10:55:13Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-12-15</title>
+    <title>AI+传媒 前沿动态 · 2026-12-16</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-15</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-16</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <summary type="text">德意志电信通过AI实时语音翻译突破语言壁垒 · 英国开发100个AI术语的英国手语标识 · Contractible Industrial AI标准化流程研究 · 谷歌强制第三方AI工具访问Gmail需通过MCP服务器 · 与NORAD打造2026圣诞活动 · 鸿蒙系统全平台适配 · 测试全民AI服务&quot;AI for All&quot; · 英国为AI术语开发手语标识</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-12-15</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-12-15.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-12-15.html</id>
     <updated>2026-12-15T12:00:00Z</updated>
     <published>2026-12-15T12:00:00Z</published>
     <summary type="text">Sphota-240M亚亿级语义优先语言模型技术报告 · OpenAI：2027 年将成为智能体企业元年 · 联合国发布AI对儿童认知危害报告 · 前英国首相谈数据中心支持AI · 与NORAD合作2026版圣诞老人追踪 · 设计师自动化动画全流程 · AI安全预警与行业应对 · 《我爱我家》AI续集侵权下架</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-16T12:00:00Z</updated>
     <published>2026-11-16T12:00:00Z</published>
     <summary type="text">中国与东盟宣布2027年为人工智能合作年 · Amplitude用OpenAI模型实现产品迭代加速 · 数据中心电力争议与AI计算需求矛盾 · DeepSeek因算力限制调整对话功能 · 韩国考生AI作弊事件 · Gondola创意协作平台 · Claude Duet消费级AI助手 · AI生成儿童色情材料激增</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-15</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-15.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-15.html</id>
-    <updated>2026-11-15T12:00:00Z</updated>
-    <published>2026-11-15T12:00:00Z</published>
-    <summary type="text">探讨 AI 生成内容的伦理边界 · 华为余承东自曝 Mate X 系列AI功能突破 · 小米18 Pro 系列海外适配生成式 AI 背屏应用 · Nvidia 领导层变动冲击传媒级 AI 算力供给 · Anthropic CEO 推动传媒 AI 伦理框架重构 · AI 优化系外行星搜索算法 · AI 虚拟形象参会实验 · 首个 AI 音乐奖项探讨版权归属</summary>
   </entry>
 </feed>
