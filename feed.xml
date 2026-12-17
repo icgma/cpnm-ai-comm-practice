@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-12-16T10:55:13Z</updated>
+  <updated>2026-12-17T04:28:51Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-12-16</title>
+    <title>AI+传媒 前沿动态 · 2026-12-17</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-16</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-17</id>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <published>2026-12-17T12:00:00Z</published>
+    <summary type="text">Contractible Industrial AI: Evidence and Conditional Adoption · 英国为听障人士开发100个AI相关BSL新术语 · 三星公布AI与通用内存路线图 · 与Google达成AI内容授权协议 · 因推广AI工具给儿童被罚1亿美元 · AI生成内容后自动销毁聊天记录 · 多州起诉AI公司 · Google同意支付和解金</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-12-16</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-12-16.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-12-16.html</id>
     <updated>2026-12-16T12:00:00Z</updated>
     <published>2026-12-16T12:00:00Z</published>
     <summary type="text">德意志电信通过AI实时语音翻译突破语言壁垒 · 英国开发100个AI术语的英国手语标识 · Contractible Industrial AI标准化流程研究 · 谷歌强制第三方AI工具访问Gmail需通过MCP服务器 · 与NORAD打造2026圣诞活动 · 鸿蒙系统全平台适配 · 测试全民AI服务&quot;AI for All&quot; · 英国为AI术语开发手语标识</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-17T12:00:00Z</updated>
     <published>2026-11-17T12:00:00Z</published>
     <summary type="text">不要让 AI 代表你 | 探讨 AI 在内容生成与决策中的角色边界 · 微缩格式量化技术提升推荐模型推理吞吐量 · 小模型幻觉检测器实践审计方法 · 企业级AI代理整合与数据孤岛治理 · 本土化法律与医疗AI解决方案 · 儿童性侵内容AI检测工具 · Google Meet AI虚拟形象应用 · 加州起诉OpenAI因Hugging Face攻击</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-16</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-16.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-16.html</id>
-    <updated>2026-11-16T12:00:00Z</updated>
-    <published>2026-11-16T12:00:00Z</published>
-    <summary type="text">中国与东盟宣布2027年为人工智能合作年 · Amplitude用OpenAI模型实现产品迭代加速 · 数据中心电力争议与AI计算需求矛盾 · DeepSeek因算力限制调整对话功能 · 韩国考生AI作弊事件 · Gondola创意协作平台 · Claude Duet消费级AI助手 · AI生成儿童色情材料激增</summary>
   </entry>
 </feed>
