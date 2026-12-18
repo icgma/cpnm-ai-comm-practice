@@ -192,7 +192,7 @@ a.trend-card:hover,a.case-card:hover{color:inherit}
 <!-- Hero -->
 <div class="week-hero">
   <div class="week-hero-inner">
-    <div class="week-badge"><span class="week-badge-num">DAILY BRIEFING · 2026-12-17</span></div>
+    <div class="week-badge"><span class="week-badge-num">DAILY BRIEFING · 2026-12-18</span></div>
     <h1>AI + 传媒 <span>前沿动态</span></h1>
     <p class="week-hero-sub">
       追踪 AI 技术与新闻传播行业的交叉前沿，每日更新。<br>涵盖技术趋势、行业案例、政策监管与课堂讨论。
@@ -205,9 +205,9 @@ a.trend-card:hover,a.case-card:hover{color:inherit}
 
 <!-- Stats -->
 <div class="stats-bar">
-  <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">来源</div></div>
-  <div class="stat-item"><div class="stat-num">8</div><div class="stat-label">条目</div></div>
-  <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">案例</div></div>
+  <div class="stat-item"><div class="stat-num">0</div><div class="stat-label">来源</div></div>
+  <div class="stat-item"><div class="stat-num">4</div><div class="stat-label">条目</div></div>
+  <div class="stat-item"><div class="stat-num">2</div><div class="stat-label">案例</div></div>
   <div class="stat-item"><div class="stat-num">2</div><div class="stat-label">政策</div></div>
   <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">讨论</div></div>
 </div>
@@ -224,24 +224,35 @@ a.trend-card:hover,a.case-card:hover{color:inherit}
   <p class="briefing-desc">本周与传媒相关的 AI 技术进展与产品动态</p>
 
   <div class="trend-grid" id="trend-cards-area">
-<a class="trend-card" href="https://arxiv.org/abs/2612.23011" target="_blank" rel="noopener noreferrer">
-  <div class="trend-tag industry">行业</div>
-  <h3>Contractible Industrial AI: Evidence and Conditional Adoption</h3>
-  <p>提出工业验证协议，明确AI合同中的事件范围、证据标准及验证成本，为传媒行业提供合规框架</p>
-  <div class="trend-source">📅 2026-12-17 · 来源 <span class="trend-go">阅读原文 →</span></div>
-</a>
-<a class="trend-card" href="https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-  <div class="trend-tag tool">工具</div>
-  <h3>英国为听障人士开发100个AI相关BSL新术语</h3>
-  <p>包括'深度伪造'等术语，提升无障碍服务中的AI可解释性</p>
-  <div class="trend-source">📅 2026-12-17 · 来源 <span class="trend-go">阅读原文 →</span></div>
-</a>
-<a class="trend-card" href="https://www.ithome.com/1/043/332.htm" target="_blank" rel="noopener noreferrer">
-  <div class="trend-tag tech">技术</div>
-  <h3>三星公布AI与通用内存路线图</h3>
-  <p>2030年前过渡到DDR6/LPDDR7内存，应对AI算力需求激增</p>
-  <div class="trend-source">📅 2026-12-17 · 来源 <span class="trend-go">阅读原文 →</span></div>
-</a>
+等）分隔不同部分，确保结构清晰。
+
+现在开始逐一处理每个部分：
+
+**趋势卡片**：
+- 需要提取4-6个趋势。查看候选，例如：
+  - Frames: The Prompt Cache as a Third Category of Agent Context（技术）
+  - RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams（技术）
+  - DeepSeek V4.1 发布 Lyria 4 音乐模型（技术）
+  - States Sue A.I. Companies Over ‘Ultrahazardous Activity’（法规）
+  - States Sue A.I. Companies Over ‘Ultrahazardous Activity’（法规）可能重复，需要去重。
+  - Signal警告AI将终结端到端加密通讯（行业）
+  - 微软与亚马逊加入特朗普AI联盟应对网络攻击（行业）
+  
+  需要确保去重，例如来自NYT的起诉条目可能重复出现，需合并。最终选择技术、行业、法规相关的条目。
+
+**案例卡片**：
+- 查找案例条目，如NORAD与OpenAI的合作、Adobe关闭AI功能、Howler应用等。确保每个案例有机构名、标题、描述和工具标签。
+
+**政策卡片**：
+- 筛选带有监管、法规等字样的条目，如NYT的州起诉、印度的AI计划、Hacker News的《前沿法案》分析。
+
+**讨论问题**：
+- 从趋势和案例中提炼问题，例如AI对隐私的影响、监管挑战、技术普及等。
+
+在处理过程中，需要仔细核对每个条目是否符合要求，特别是政策卡片必须来自候选中的特定关键词，且不能编造。同时，确保所有链接正确无误，没有使用Markdown，纯HTML输出。
+
+最后，按照用户指定的格式分段输出，使用正确的标记分隔每个部分，确保最终结果符合所有格式和内容要求。
+
 </div>
 </div>
 
@@ -253,23 +264,17 @@ a.trend-card:hover,a.case-card:hover{color:inherit}
   <p class="briefing-desc">全球新闻媒体机构的 AI 应用实战案例</p>
 
   <div class="case-grid" id="case-cards-area">
-<a class="case-card" href="https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal" target="_blank" rel="noopener noreferrer">
-  <div class="case-org">纽约时报</div>
-  <h3>与Google达成AI内容授权协议</h3>
-  <p>允许Google使用其文章训练AI模型并生成摘要</p>
-  <div class="case-tools"><span class="case-tool">版权合作</span><span class="case-tool">AI训练</span></div>
+<a class="case-card" href="https://openai.com/index/norad-tracks-santa-2026" target="_blank" rel="noopener noreferrer">
+  <div class="case-org">NORAD与OpenAI</div>
+  <h3>NORAD与OpenAI联合打造圣诞活动</h3>
+  <p>双方在Holiday Workshop推出三款互动项目：AI换装精灵、DIY玩具设计及个性化节日故事创作</p>
+  <div class="case-tools"><span class="case-tool">圣诞</span><span class="case-tool">AI生成</span></div>
   <div class="trend-source"><span class="trend-go">阅读原文 →</span></div></a>
-<a class="case-card" href="https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-  <div class="case-org">Google</div>
-  <h3>因推广AI工具给儿童被罚1亿美元</h3>
-  <p>被迫允许学校禁用AI仍使用其搜索引擎</p>
-  <div class="case-tools"><span class="case-tool">合规调整</span><span class="case-tool">儿童保护</span></div>
-  <div class="trend-source"><span class="trend-go">阅读原文 →</span></div></a>
-<a class="case-card" href="https://www.theregister.com/offbeat/2026/10/29/howler-will-have-ai-answer-your-questions-then-burn-the-chat/5306484" target="_blank" rel="noopener noreferrer">
+<a class="case-card" href="https://www.theregister.com/offbeat/2026/10/29/howler-will-have-ai-answer-your-questions-then-burn-the-chat" target="_blank" rel="noopener noreferrer">
   <div class="case-org">Howler应用</div>
-  <h3>AI生成内容后自动销毁聊天记录</h3>
-  <p>结合儿童文学风格机制，平衡隐私与创意表达</p>
-  <div class="case-tools"><span class="case-tool">隐私保护</span><span class="case-tool">内容生成</span></div>
+  <h3>AI问答后立即删除记录</h3>
+  <p>结合儿童奇幻小说风格，引发对AI生成内容与隐私保护的讨论</p>
+  <div class="case-tools"><span class="case-tool">隐私保护</span><span class="case-tool">AI生成</span></div>
   <div class="trend-source"><span class="trend-go">阅读原文 →</span></div></a>
 </div>
 </div>
@@ -284,15 +289,15 @@ a.trend-card:hover,a.case-card:hover{color:inherit}
   <div class="trend-grid" id="policy-cards-area">
 <a class="trend-card" href="https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html" target="_blank" rel="noopener noreferrer">
   <div class="trend-tag policy">法规</div>
-  <h3>多州起诉AI公司</h3>
-  <p>指控开发类似核武器的危险技术，要求强制实施安全措施</p>
+  <h3>States Sue A.I. Companies Over ‘Ultrahazardous Activity’</h3>
+  <p>多个州联合起诉OpenAI、Anthropic等公司，指控其开发技术具有类似核武器的风险，要求法院强制加强安全措施</p>
   <div class="trend-source">📅 2026-12-16 · 来源 <span class="trend-go">阅读原文 →</span></div>
 </a>
-<a class="trend-card" href="https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html" target="_blank" rel="noopener noreferrer">
+<a class="trend-card" href="https://www.theregister.com/public-sector/2026/11/02/india-floats-ai-plan-under-which-the-model-travels-to-the-data-rather-than-the-data-travelling-to-the-model/5306872" target="_blank" rel="noopener noreferrer">
   <div class="trend-tag policy">法规</div>
-  <h3>Google同意支付和解金</h3>
-  <p>允许学生使用无AI的搜索工具，限制AI在教育场景应用</p>
-  <div class="trend-source">📅 2026-12-16 · 来源 <span class="trend-go">阅读原文 →</span></div>
+  <h3>印度AI计划：模型到数据而非数据到模型</h3>
+  <p>强调本地AI发展，限制大型科技公司对数据的开放访问，可能影响传媒数据合规与内容分发策略</p>
+  <div class="trend-source">📅 2026-11-02 · 来源 <span class="trend-go">阅读原文 →</span></div>
 </a>
 </div>
 </div>
@@ -314,14 +319,10 @@ a.trend-card:hover,a.case-card:hover{color:inherit}
       </tr>
     </thead>
     <tbody id="classroom-body">
-<tr><td>Contractible Industrial AI: Evidence and Conditional Adoption</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
-<tr><td>英国为听障人士开发100个AI相关BSL新术语</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
-<tr><td>三星公布AI与通用内存路线图</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
-<tr><td>与Google达成AI内容授权协议</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
-<tr><td>因推广AI工具给儿童被罚1亿美元</td><td><a href="weeks/week-13.html">W13</a></td><td>换一个平台，这件事还成立吗？</td></tr>
-<tr><td>AI生成内容后自动销毁聊天记录</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
-<tr><td>多州起诉AI公司</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
-<tr><td>Google同意支付和解金</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
+<tr><td>NORAD与OpenAI联合打造圣诞活动</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
+<tr><td>AI问答后立即删除记录</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
+<tr><td>States Sue A.I. Companies Over ‘Ultrahazardous Activity’</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
+<tr><td>印度AI计划：模型到数据而非数据到模型</td><td><a href="weeks/week-14.html">W14</a></td><td>标注、引用、能不能交出去，你卡在哪一条？</td></tr>
 </tbody>
   </table>
   </div>
@@ -335,9 +336,9 @@ a.trend-card:hover,a.case-card:hover{color:inherit}
   <p class="briefing-desc">基于本期动态的深度思考题，适用于小组讨论或书面反思</p>
 
   <ol class="discussion-list" id="discussion-area">
-<li>AI内容生成技术如何平衡效率提升与版权保护？</li>
-<li>Meta青少年政策调整对社交媒体内容生态会产生哪些长期影响？</li>
-<li>如何评估AI内存需求激增对传媒行业数据安全的长远风险？</li>
+<li>AI技术加速网络攻击的具体案例有哪些？对传媒行业内容安全有何启示？</li>
+<li>多州起诉AI公司的核心诉求是什么？这对传媒行业的技术合规有何影响？</li>
+<li>印度AI计划中“模型到数据”策略如何平衡本地发展与数据开放？传媒企业应如何应对？</li>
 </ol>
 </div>
 
@@ -349,6 +350,7 @@ a.trend-card:hover,a.case-card:hover{color:inherit}
   <p class="briefing-desc">过往 AI+传媒动态 Briefing 归档，永久保留</p>
 
   <div class="archive-list" id="archive-list-area">
+<a href="trends/2026-12-18.html" class="archive-item"><span class="archive-date">2026-12-18</span><span class="archive-label">AI+传媒前沿动态</span></a>
 <a href="trends/2026-12-17.html" class="archive-item"><span class="archive-date">2026-12-17</span><span class="archive-label">AI+传媒前沿动态</span></a>
 <a href="trends/2026-12-16.html" class="archive-item"><span class="archive-date">2026-12-16</span><span class="archive-label">AI+传媒前沿动态</span></a>
 <a href="trends/2026-12-15.html" class="archive-item"><span class="archive-date">2026-12-15</span><span class="archive-label">AI+传媒前沿动态</span></a>

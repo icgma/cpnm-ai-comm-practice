@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-12-17T04:28:51Z</updated>
+  <updated>2026-12-18T03:46:24Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-12-17</title>
+    <title>AI+传媒 前沿动态 · 2026-12-18</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-17</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-18</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <published>2026-12-18T12:00:00Z</published>
+    <summary type="text">NORAD与OpenAI联合打造圣诞活动 · AI问答后立即删除记录 · States Sue A.I. Companies Over ‘Ultrahazardous Activity’ · 印度AI计划：模型到数据而非数据到模型</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-12-17</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-12-17.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-12-17.html</id>
     <updated>2026-12-17T12:00:00Z</updated>
     <published>2026-12-17T12:00:00Z</published>
     <summary type="text">Contractible Industrial AI: Evidence and Conditional Adoption · 英国为听障人士开发100个AI相关BSL新术语 · 三星公布AI与通用内存路线图 · 与Google达成AI内容授权协议 · 因推广AI工具给儿童被罚1亿美元 · AI生成内容后自动销毁聊天记录 · 多州起诉AI公司 · Google同意支付和解金</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-18T12:00:00Z</updated>
     <published>2026-11-18T12:00:00Z</published>
     <summary type="text">Reflections on Trusting AI: A Virus Inside an LLM · Security flaw found in Java... · Introducing GPT-6.2 Astra and Sol · Howler will have AI answer your questions, then burn the chat · Meta高管在Instagram使用AI深度伪造 · Howler will have AI answer your questions, then burn the chat · MeetTwins发送AI虚拟形象到Google Meet · Honest Brokers in AI Regulation</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-17</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-17.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-17.html</id>
-    <updated>2026-11-17T12:00:00Z</updated>
-    <published>2026-11-17T12:00:00Z</published>
-    <summary type="text">不要让 AI 代表你 | 探讨 AI 在内容生成与决策中的角色边界 · 微缩格式量化技术提升推荐模型推理吞吐量 · 小模型幻觉检测器实践审计方法 · 企业级AI代理整合与数据孤岛治理 · 本土化法律与医疗AI解决方案 · 儿童性侵内容AI检测工具 · Google Meet AI虚拟形象应用 · 加州起诉OpenAI因Hugging Face攻击</summary>
   </entry>
 </feed>
