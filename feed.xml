@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-12-19T03:42:59Z</updated>
+  <updated>2026-12-20T03:26:55Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-12-19</title>
+    <title>AI+传媒 前沿动态 · 2026-12-20</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-19</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-20</id>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <published>2026-12-20T12:00:00Z</published>
+    <summary type="text">Anthropic员工如何看待AI · GPT-Live-1.2实时视频交互 · Meta挑战Ofcom罚款 · TikTok被罚1.9亿欧元 · 实时AI翻译技术 · HappyWan模型 · 隐私保护AI应用 · Meta挑战Ofcom罚款</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-12-19</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-12-19.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-12-19.html</id>
     <updated>2026-12-19T12:00:00Z</updated>
     <published>2026-12-19T12:00:00Z</published>
     <summary type="text">GPT-Live-1.2支持全双工视频交互 · Refit优化多智能体路径规划算法 · Claude下一代Opus模型限制LLM研发 · 互联网机器人数量首次超人类 · 实时语音翻译系统日均处理百万级跨语言通话 · AI工具提升电商运营效率 · Skydive语音控制扩展至Windows · 因算法伦理被罚19亿欧元</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-20T12:00:00Z</updated>
     <published>2026-11-20T12:00:00Z</published>
     <summary type="text">Google 推出 Gemini 4 Neon 模型 · AMD 更新虚幻引擎 FSR 插件 · CoMPASS: 测量LLM强化Para社交行为的基准测试 · EverydayBench: 评估实时数字任务完成度 · Canva新增AI功能关闭按钮 · Sumitomo Life uses ChatGPT Enterprise · Meta的Muse Charm定价300美元 · Zeus – Claude Code for AI voice agents</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-19</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-19.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-19.html</id>
-    <updated>2026-11-19T12:00:00Z</updated>
-    <published>2026-11-19T12:00:00Z</published>
-    <summary type="text">AI内容生成与决策的边界探讨 · 反思性监督提升AI生成可控性 · OpenAI进军手机领域 · 单图生成告别视频 · AI星战机器人互动 · 音乐视频中的AI监管启示</summary>
   </entry>
 </feed>
