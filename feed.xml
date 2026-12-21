@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-12-20T03:26:55Z</updated>
+  <updated>2026-12-21T03:48:26Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-12-20</title>
+    <title>AI+传媒 前沿动态 · 2026-12-21</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-20</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-21</id>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <published>2026-12-21T12:00:00Z</published>
+    <summary type="text">Anthropic Bun 1.5发布：Claude Code性能优化显著 · 如何构建Intelligent UI在ChatGPT · GPT-Live-1.2支持全双工视频 · 全球选举AI影响报告 · TikTok fined €1.9bn and told to stop &#x27;addictive features&#x27; · 开源项目Crosspoint Reader的AI与社区经验 · Meta败诉英国Ofcom在线安全法案罚款 · 印度AI数据流动新规</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-12-20</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-12-20.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-12-20.html</id>
     <updated>2026-12-20T12:00:00Z</updated>
     <published>2026-12-20T12:00:00Z</published>
     <summary type="text">Anthropic员工如何看待AI · GPT-Live-1.2实时视频交互 · Meta挑战Ofcom罚款 · TikTok被罚1.9亿欧元 · 实时AI翻译技术 · HappyWan模型 · 隐私保护AI应用 · Meta挑战Ofcom罚款</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-21T12:00:00Z</updated>
     <published>2026-11-21T12:00:00Z</published>
     <summary type="text">腾讯混元大模型Hy4改进计划 · Hebbia金融研究AI应用 · Signal限制AI代理截图 · 印度AI数据本地化计划 · Anthropic纯AI上市 · AI生成通缉令 · Muse Charm AI助手 · AI虚拟形象协作</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-20</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-20.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-20.html</id>
-    <updated>2026-11-20T12:00:00Z</updated>
-    <published>2026-11-20T12:00:00Z</published>
-    <summary type="text">Google 推出 Gemini 4 Neon 模型 · AMD 更新虚幻引擎 FSR 插件 · CoMPASS: 测量LLM强化Para社交行为的基准测试 · EverydayBench: 评估实时数字任务完成度 · Canva新增AI功能关闭按钮 · Sumitomo Life uses ChatGPT Enterprise · Meta的Muse Charm定价300美元 · Zeus – Claude Code for AI voice agents</summary>
   </entry>
 </feed>
