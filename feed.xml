@@ -5,12 +5,20 @@
   <link rel="self" type="application/atom+xml" href="https://jou2327a.aisbest.eu.cc/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
   <id>https://jou2327a.aisbest.eu.cc/</id>
-  <updated>2026-12-21T03:48:26Z</updated>
+  <updated>2026-12-22T05:22:04Z</updated>
   <generator uri="https://jou2327a.aisbest.eu.cc">LongCat Daily Pipeline</generator>
   <entry>
-    <title>AI+传媒 前沿动态 · 2026-12-21</title>
+    <title>AI+传媒 前沿动态 · 2026-12-22</title>
     <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/ai-trends.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-21</id>
+    <id>https://jou2327a.aisbest.eu.cc/ai-trends.html#2026-12-22</id>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <published>2026-12-22T12:00:00Z</published>
+    <summary type="text">OpenAI用GPT-Ada开发两款游戏 · GPT-Live-1.2实现实时视频交互 · AI颠覆影视反派塑造 · 印度AI数据主权计划 · AI代理实验引发虚拟婚礼事故 · AI问答后自动销毁记录 · 美国国会AI监管进展</summary>
+  </entry>
+  <entry>
+    <title>AI+传媒 前沿动态 · 2026-12-21</title>
+    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-12-21.html"/>
+    <id>https://jou2327a.aisbest.eu.cc/trends/2026-12-21.html</id>
     <updated>2026-12-21T12:00:00Z</updated>
     <published>2026-12-21T12:00:00Z</published>
     <summary type="text">Anthropic Bun 1.5发布：Claude Code性能优化显著 · 如何构建Intelligent UI在ChatGPT · GPT-Live-1.2支持全双工视频 · 全球选举AI影响报告 · TikTok fined €1.9bn and told to stop &#x27;addictive features&#x27; · 开源项目Crosspoint Reader的AI与社区经验 · Meta败诉英国Ofcom在线安全法案罚款 · 印度AI数据流动新规</summary>
@@ -238,13 +246,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <published>2026-11-22T12:00:00Z</published>
     <summary type="text">AI助手对话中品牌形象监测 · 对抗蒸馏防护 · 特斯拉FSD v15实景视图 · AI贸易生态重构 · Together.ai提示泄露事件 · 提示泄露安全事件 · MS Office功能整合 · AI内容推荐突破</summary>
-  </entry>
-  <entry>
-    <title>AI+传媒 前沿动态 · 2026-11-21</title>
-    <link rel="alternate" type="text/html" href="https://jou2327a.aisbest.eu.cc/trends/2026-11-21.html"/>
-    <id>https://jou2327a.aisbest.eu.cc/trends/2026-11-21.html</id>
-    <updated>2026-11-21T12:00:00Z</updated>
-    <published>2026-11-21T12:00:00Z</published>
-    <summary type="text">腾讯混元大模型Hy4改进计划 · Hebbia金融研究AI应用 · Signal限制AI代理截图 · 印度AI数据本地化计划 · Anthropic纯AI上市 · AI生成通缉令 · Muse Charm AI助手 · AI虚拟形象协作</summary>
   </entry>
 </feed>
